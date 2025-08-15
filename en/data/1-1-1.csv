@@ -1,0 +1,28 @@
+Year,OBS_STATUS,UNIT_MULT,BASE_PER,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,URBANISATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,2021,"Accessed June 5, 2025. Based on data from EESIC. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,None,None,None,PT,2025-08-11T00:00:00,2014,27.9
+2014,A,0,2021,"Accessed June 5, 2025. Based on data from EESIC. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,None,None,None,PT,2025-08-11T00:00:00,2014,31.4
+2013,A,0,2021,"Accessed June 5, 2025. Survey name: EESIC. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,None,None,R,PT,2025-08-11T00:00:00,2013,37.95483
+2013,A,0,2021,"Accessed June 5, 2025. Survey name: EESIC. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,None,None,U,PT,2025-08-11T00:00:00,2013,21.35464
+2013,A,0,2021,"Accessed June 5, 2025. Survey name: EESIC. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,None,Y_GE65,None,PT,2025-08-11T00:00:00,2013,21.97445
+2013,A,0,2021,"Accessed June 5, 2025. Survey name: EESIC. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,None,Y0T14,None,PT,2025-08-11T00:00:00,2013,40.25543
+2013,A,0,2021,"Accessed June 5, 2025. Survey name: EESIC. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,None,Y15T64,None,PT,2025-08-11T00:00:00,2013,30.24118
+2013,A,0,2021,"Accessed June 5, 2025. Survey name: EESIC. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,F,None,None,PT,2025-08-11T00:00:00,2013,31.28692
+2013,A,0,2021,"Accessed June 5, 2025. Survey name: EESIC. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,174,M,None,None,PT,2025-08-11T00:00:00,2013,31.44493
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,None,Y_GE15,None,PT,2025-03-15T00:00:00,2014,11.95
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,None,Y_GE15,None,PT,2025-03-15T00:00:00,2014,15.07
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,None,Y_GE25,None,PT,2025-03-15T00:00:00,2014,11.24
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,None,Y_GE25,None,PT,2025-03-15T00:00:00,2014,14.57
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,None,Y15T24,None,PT,2025-03-15T00:00:00,2014,16.55
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,None,Y15T24,None,PT,2025-03-15T00:00:00,2014,19.38
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,F,Y_GE15,None,PT,2025-03-15T00:00:00,2014,14.23
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,F,Y_GE15,None,PT,2025-03-15T00:00:00,2014,16.86
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,F,Y_GE25,None,PT,2025-03-15T00:00:00,2014,13.71
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,F,Y_GE25,None,PT,2025-03-15T00:00:00,2014,16.53
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,F,Y15T24,None,PT,2025-03-15T00:00:00,2014,16.8
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,F,Y15T24,None,PT,2025-03-15T00:00:00,2014,19.36
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,M,Y_GE15,None,PT,2025-03-15T00:00:00,2014,10.37
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,M,Y_GE15,None,PT,2025-03-15T00:00:00,2014,14.02
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,M,Y_GE25,None,PT,2025-03-15T00:00:00,2014,9.66
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,M,Y_GE25,None,PT,2025-03-15T00:00:00,2014,13.45
+2004,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,M,Y15T24,None,PT,2025-03-15T00:00:00,2014,16.27
+2014,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,174,M,Y15T24,None,PT,2025-03-15T00:00:00,2014,19.39

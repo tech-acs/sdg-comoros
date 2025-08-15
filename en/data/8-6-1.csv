@@ -1,0 +1,13 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,None,Y15T24,PT,2025-03-15T00:00:00,2021,37.17
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,None,Y15T24,PT,2025-03-15T00:00:00,2021,27.58
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,None,Y15T24,PT,2025-03-15T00:00:00,2021,21.17
+2004,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,F,Y15T24,PT,2025-03-15T00:00:00,2021,41.04
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,F,Y15T24,PT,2025-03-15T00:00:00,2021,33.13
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,F,Y15T24,PT,2025-03-15T00:00:00,2021,22.83
+2004,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,M,Y15T24,PT,2025-03-15T00:00:00,2021,32.93
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,M,Y15T24,PT,2025-03-15T00:00:00,2021,21.35
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET,174,M,Y15T24,PT,2025-03-15T00:00:00,2021,19.61
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET_19ICLS,174,None,Y15T24,PT,2025-03-15T00:00:00,2021,24.04
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET_19ICLS,174,F,Y15T24,PT,2025-03-15T00:00:00,2021,26.42
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_NEET_19ICLS,174,M,Y15T24,PT,2025-03-15T00:00:00,2021,21.81

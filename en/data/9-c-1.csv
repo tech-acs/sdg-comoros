@@ -1,0 +1,28 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2006,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,40.0
+2017,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,90.85
+2018,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,90.85
+2019,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,85.92
+2020,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,92.0
+2021,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,92.0
+2022,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,92.0
+2023,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_2GNTWK,174,PT,2025-03-06T00:00:00,2023,le mode de calcul du nombre d'abonnés n'est pas appliqué comme il faut. Il semblerait que l'opérateur historique ne fait pas de nottoyage sur ses abonnés,94.0
+2015,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,72.96
+2016,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,76.8
+2017,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,89.83
+2018,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,89.83
+2019,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,79.87
+2020,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,84.0
+2021,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,87.0
+2022,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,87.0
+2023,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_3GNTWK,174,PT,2025-03-06T00:00:00,2023,ANRTIC,94.0
+2015,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,57.0
+2016,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,60.0
+2017,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,82.48
+2018,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,82.48
+2019,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,79.87
+2020,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,81.0
+2021,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,85.0
+2022,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,85.0
+2023,A,0,Autorité Nationale de Régulation des TIC,IT_MOB_4GNTWK,174,PT,2025-03-06T00:00:00,2023,Telma n'a pas fourni ses données dans cette rubrique,94.0
+2021,A,0,Data based on the ITU DataHub,IT_MOB_5GNTWK,174,PT,2025-03-08T00:00:00,2023,Data not available,0.0

@@ -1,0 +1,16 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD,174,PT,2025-03-21T00:00:00,2023,26
+2020,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD,174,PT,2025-03-21T00:00:00,2023,20
+2023,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD,174,PT,2025-03-21T00:00:00,2023,25
+2017,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_EE,174,PT,2024-05-08T00:00:00,2023,27
+2020,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_EE,174,PT,2024-05-08T00:00:00,2023,37
+2023,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_EE,174,PT,2024-05-08T00:00:00,2023,35
+2017,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_FI,174,PT,2024-05-08T00:00:00,2023,28
+2020,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_FI,174,PT,2024-05-08T00:00:00,2023,7
+2023,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_FI,174,PT,2024-05-08T00:00:00,2023,4
+2017,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_IP,174,PT,2024-05-08T00:00:00,2023,35
+2020,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_IP,174,PT,2024-05-08T00:00:00,2023,26
+2023,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_IP,174,PT,2024-05-08T00:00:00,2023,30
+2017,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_MI,174,PT,2024-05-08T00:00:00,2023,14
+2020,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_MI,174,PT,2024-05-08T00:00:00,2023,10
+2023,A,0,"Directorate General of Energy, Mines and Water",ER_H2O_IWRMD_MI,174,PT,2024-05-08T00:00:00,2023,31

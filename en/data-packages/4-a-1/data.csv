@@ -1,0 +1,28 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACC_HNDWSH,174,ISCED11_1,PT,2025-03-05T00:00:00,2021,96.07843
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACC_HNDWSH,174,ISCED11_2,PT,2025-03-05T00:00:00,2021,99.29825
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACC_HNDWSH,174,ISCED11_3,PT,2025-03-05T00:00:00,2021,96.74419
+2017,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_CMPTR,174,AGG_2_3,PT,2025-03-05T00:00:00,2017,45.60669
+2017,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_CMPTR,174,ISCED11_1,PT,2025-03-05T00:00:00,2017,30.83942
+2017,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_CMPTR,174,ISCED11_2,PT,2025-03-05T00:00:00,2017,40.51095
+2017,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_CMPTR,174,ISCED11_3,PT,2025-03-05T00:00:00,2017,52.45098
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_ELECT,174,ISCED11_1,PT,2025-03-05T00:00:00,2021,40.87591
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_ELECT,174,ISCED11_1,PT,2025-03-05T00:00:00,2021,48.43137
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_ELECT,174,ISCED11_2,PT,2025-03-05T00:00:00,2021,49.63504
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_ELECT,174,ISCED11_2,PT,2025-03-05T00:00:00,2021,69.47368
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_ELECT,174,ISCED11_3,PT,2025-03-05T00:00:00,2021,56.86275
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_ELECT,174,ISCED11_3,PT,2025-03-05T00:00:00,2021,71.16279
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_H2O,174,ISCED11_1,PT,2025-03-05T00:00:00,2021,74.5098
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_H2O,174,ISCED11_2,PT,2025-03-05T00:00:00,2021,88.77193
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_H2O,174,ISCED11_3,PT,2025-03-05T00:00:00,2021,87.90698
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,AGG_2_3,PT,2025-03-05T00:00:00,2021,11.08787
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,AGG_2_3,PT,2025-03-05T00:00:00,2021,24.8
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,ISCED11_1,PT,2025-03-05T00:00:00,2021,8.0292
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,ISCED11_1,PT,2025-03-05T00:00:00,2021,21.37255
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,ISCED11_2,PT,2025-03-05T00:00:00,2021,9.85401
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,ISCED11_2,PT,2025-03-05T00:00:00,2021,24.5614
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,ISCED11_3,PT,2025-03-05T00:00:00,2021,12.7451
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_INTNT,174,ISCED11_3,PT,2025-03-05T00:00:00,2021,25.11628
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_SANIT,174,ISCED11_1,PT,2025-03-05T00:00:00,2021,73.33333
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_SANIT,174,ISCED11_2,PT,2025-03-05T00:00:00,2021,80.35088
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_ACS_SANIT,174,ISCED11_3,PT,2025-03-05T00:00:00,2021,80.0

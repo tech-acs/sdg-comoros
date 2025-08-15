@@ -1,0 +1,23 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,AGG_2_3,PT,2025-03-05T00:00:00,2003,51.19153
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_02,PT,2025-03-05T00:00:00,2017,55.97668
+2008,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,57.42198
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,55.15353
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,75.05784
+2016,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,74.87548
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,71.90552
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,56.76652
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,75.05784
+2003,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_2,PT,2025-03-05T00:00:00,2011,55.66132
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_2,PT,2025-03-05T00:00:00,2011,77.88504
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,174,None,ISCED11_3,PT,2025-03-05T00:00:00,2003,44.8325
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,67.2089
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,77.42285
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,59.65167
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,77.42285
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,174,F,ISCED11_2,PT,2025-03-05T00:00:00,2011,59.85222
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,50.51105
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,73.29293
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,54.50758
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,174,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,73.29293
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,174,M,ISCED11_2,PT,2025-03-05T00:00:00,2011,81.79391

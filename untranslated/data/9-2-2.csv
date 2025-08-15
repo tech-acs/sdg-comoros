@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_MANF,174,ISIC4_C,PT,2025-02-27T00:00:00,2021,7.33
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_MANF,174,ISIC4_C,PT,2025-02-27T00:00:00,2021,9.51
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_MANF,174,ISIC4_C,PT,2025-02-27T00:00:00,2021,5.25
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_MANF_19ICLS,174,ISIC4_C,PT,2025-02-27T00:00:00,2021,6.17
